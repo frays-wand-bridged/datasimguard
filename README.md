@@ -52,3 +52,4 @@ journal et signalé par une notification.
   « Double SIM intelligent »…) doivent être coupées à la main dans les réglages.
 - Les API internes utilisées peuvent changer selon la version d'Android ou le constructeur ;
   en cas d'échec, l'erreur exacte apparaît dans le journal.
+# datasimguard
